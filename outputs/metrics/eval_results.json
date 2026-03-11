@@ -1,0 +1,16 @@
+{
+  "in_domain": {
+    "domain": "SST-2 (Movie Reviews)",
+    "n_samples": 872,
+    "accuracy": 0.6823394495412844,
+    "macro_f1": 0.6814912198576136,
+    "ece": 0.06403962406543415
+  },
+  "out_of_domain": {
+    "domain": "Twitter TweetEval Sentiment",
+    "n_samples": 2000,
+    "accuracy": 0.5955,
+    "macro_f1": 0.5954829091529117,
+    "ece": 0.017498496949672697
+  }
+}

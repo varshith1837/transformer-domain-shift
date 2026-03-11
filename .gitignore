@@ -1,0 +1,15 @@
+# Model checkpoint (too large for GitHub)
+outputs/model/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+# HuggingFace cache
+.cache/
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Correct \u2014 In-Domain",
+    "text": "a rewarding work of art for only the most patient and challenge-hungry moviegoers . ",
+    "true_label": 1,
+    "prediction": 1
+  },
+  {
+    "title": "Incorrect \u2014 In-Domain",
+    "text": "fresnadillo 's dark and jolting images have a way of plying into your subconscious like the nightmare you had a week ago that wo n't go away . ",
+    "true_label": 1,
+    "prediction": 0
+  },
+  {
+    "title": "Correct \u2014 OOD",
+    "text": "But for us Democrats, Obamacare is a badge of honor. Because no ... #KathleenSebelius #aphorism",
+    "true_label": 1,
+    "prediction": 1
+  },
+  {
+    "title": "Incorrect \u2014 OOD",
+    "text": "That was possibly the best finale I have ever seen. #Westworld",
+    "true_label": 1,
+    "prediction": 0
+  }
+]
