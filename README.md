@@ -4,7 +4,7 @@
 
 ---
 
-## 🔍 Project Overview
+## Project Overview
 
 Performance degradation under **domain shift** is well-known in NLP — but the *mechanisms* behind it are poorly understood. This project bridges that gap.
 
@@ -18,7 +18,7 @@ Performance degradation under **domain shift** is well-known in NLP — but the 
 
 ---
 
-## 🎯 Research Questions
+## Research Questions
 
 1. **How much** does performance degrade under domain shift, and which error types increase most?
 2. Are certain **linguistic properties** (sentence length, rare tokens, label ambiguity) more responsible for failures?
@@ -26,7 +26,7 @@ Performance degradation under **domain shift** is well-known in NLP — but the 
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 transformer_shift/
@@ -59,7 +59,7 @@ transformer_shift/
 
 ---
 
-## ⚡ Quick Start
+##  Quick Start
 
 ### 1. Install dependencies
 ```bash
@@ -88,7 +88,7 @@ jupyter lab notebooks/full_analysis.ipynb
 
 ---
 
-## 📊 Key Results
+## Key Results
 
 | Metric | In-Domain (SST-2) | Out-of-Domain (TweetEval) | Delta |
 |--------|:-----------------:|:-----------------------:|:-----:|
@@ -103,7 +103,7 @@ jupyter lab notebooks/full_analysis.ipynb
 
 ---
 
-## 🧩 Analysis Phases
+## Analysis Phases
 
 ### Phase 1 — Baseline Evaluation
 Confusion matrices and calibration (reliability) diagrams comparing in-domain vs. OOD.
@@ -130,7 +130,7 @@ CLS-token attention heatmaps for correct vs. incorrect, in-domain vs. OOD exampl
 
 ---
 
-## 🛠️ Implementation Highlights
+## Implementation Highlights
 
 - **HuggingFace `Trainer` API** with early stopping and mixed precision (`fp16`)
 - **Custom ECE** (Expected Calibration Error) implementation — no external library dependency
@@ -141,7 +141,7 @@ CLS-token attention heatmaps for correct vs. incorrect, in-domain vs. OOD exampl
 
 ---
 
-## 🎓 What This Project Demonstrates
+## What This Project Demonstrates
 
 | Skill Area | Evidence |
 |---|---|
@@ -153,7 +153,7 @@ CLS-token attention heatmaps for correct vs. incorrect, in-domain vs. OOD exampl
 
 ---
 
-## 📖 References
+##  References
 
 - Devlin et al. (2019) — [BERT: Pre-training of Deep Bidirectional Transformers](https://arxiv.org/abs/1810.04805)
 - Guo et al. (2017) — [On Calibration of Modern Neural Networks](https://arxiv.org/abs/1706.04599)
